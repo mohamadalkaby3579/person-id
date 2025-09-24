@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>محمد صلاح عبدالباري عبدالواحد - الملف الشخصي</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap');
+        
+        body {
+            font-family: 'Cairo', sans-serif;
+        }
+        
+        .glowing-border {
+            position: relative;
+            background: linear-gradient(45deg, #ff6b6b, #4ecdc4, #45b7d1, #96ceb4, #feca57, #ff9ff3, #54a0ff);
+            background-size: 400% 400%;
+            animation: gradientShift 4s ease infinite;
+            padding: 8px;
+            border-radius: 24px;
+        }
+        
+        .inner-content {
+            background: rgba(255, 255, 255, 0.3);
+            border-radius: 16px;
+            position: relative;
+            z-index: 2;
+        }
+        
+        @keyframes gradientShift {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        
+        .profile-image {
+            width: 180px;
+            height: 240px;
+            border-radius: 20px;
+            object-fit: cover;
+            border: 4px solid #fff;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+        }
+        
+        .info-section {
+            background: linear-gradient(135deg, rgba(245, 247, 250, 0.4) 0%, rgba(195, 207, 226, 0.4) 100%);
+        }
+        
+        .floating-particles {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            pointer-events: none;
+        }
+        
+        .particle {
+            position: absolute;
+            color: #000000;
+            font-weight: bold;
+            font-size: 16px;
+            opacity: 0.7;
+            animation: float 8s infinite ease-in-out;
+        }
+        
+        @keyframes float {
+            0% {
+                transform: translateY(0px);
+                opacity: 0.7;
+            }
+            50% {
+                transform: translateY(-50px);
+                opacity: 1;
+            }
+            100% {
+                transform: translateY(-100px);
+                opacity: 0.3;
+            }
+        }
+    </style>
+</head>
+<body class="min-h-screen bg-gradient-to-br from-pink-400 via-purple-500 to-indigo-600 relative">
+    <!-- Floating Particles -->
+    <div class="floating-particles">
+        <!-- Arabic Words -->
+        <div class="particle" style="left: 8%; top: 12%; animation-delay: 0s; color: #000000;">البرمجة</div>
+        <div class="particle" style="left: 20%; top: 25%; animation-delay: 1.5s; color: #000000;">البحث العلمي</div>
+        <div class="particle" style="left: 15%; top: 65%; animation-delay: 3s; color: #000000;">التطوير</div>
+        <div class="particle" style="left: 25%; top: 85%; animation-delay: 4.5s; color: #000000;">الابتكار</div>
+        <div class="particle" style="left: 10%; top: 45%; animation-delay: 6s; color: #000000;">التقنية</div>
+        <div class="particle" style="left: 5%; top: 75%; animation-delay: 2s; color: #000000;">الذكاء الاصطناعي</div>
+        
+        <!-- English Words -->
+        <div class="particle" style="left: 75%; top: 15%; animation-delay: 1s; color: #000000;">Programming</div>
+        <div class="particle" style="left: 85%; top: 30%; animation-delay: 2.5s; color: #000000;">Research</div>
+        <div class="particle" style="left: 80%; top: 55%; animation-delay: 4s; color: #000000;">Development</div>
+        <div class="particle" style="left: 90%; top: 75%; animation-delay: 5.5s; color: #000000;">Innovation</div>
+        <div class="particle" style="left: 70%; top: 85%; animation-delay: 3.5s; color: #000000;">Technology</div>
+        <div class="particle" style="left: 95%; top: 45%; animation-delay: 7s; color: #000000;">AI</div>
+        
+        <!-- Center Area -->
+        <div class="particle" style="left: 45%; top: 8%; animation-delay: 1.2s; color: #000000;">Code</div>
+        <div class="particle" style="left: 55%; top: 92%; animation-delay: 3.8s; color: #000000;">علوم الحاسوب</div>
+        <div class="particle" style="left: 40%; top: 35%; animation-delay: 5s; color: #000000;">Software</div>
+        <div class="particle" style="left: 60%; top: 65%; animation-delay: 6.5s; color: #000000;">خوارزميات</div>
+        
+        <!-- Emojis -->
+        <div class="particle" style="left: 12%; top: 35%; animation-delay: 2.2s; color: #000000;">💻</div>
+        <div class="particle" style="left: 88%; top: 20%; animation-delay: 3.7s; color: #000000;">🔬</div>
+        <div class="particle" style="left: 30%; top: 50%; animation-delay: 5.2s; color: #000000;">🚀</div>
+        <div class="particle" style="left: 65%; top: 40%; animation-delay: 6.7s; color: #000000;">⚡</div>
+        <div class="particle" style="left: 18%; top: 78%; animation-delay: 4.2s; color: #000000;">🎯</div>
+        <div class="particle" style="left: 82%; top: 65%; animation-delay: 7.5s; color: #000000;">💡</div>
+        <div class="particle" style="left: 50%; top: 25%; animation-delay: 8s; color: #000000;">🌟</div>
+        <div class="particle" style="left: 35%; top: 15%; animation-delay: 1.8s; color: #000000;">📊</div>
+    </div>
+
+    <div class="container mx-auto px-6 py-12 relative z-10">
+        <!-- Main Card with Glowing Border -->
+        <div class="max-w-4xl mx-auto">
+            <div class="glowing-border">
+                <div class="inner-content p-8">
+                    <!-- Header Section -->
+                    <div class="text-center mb-8">
+                        <h1 class="text-4xl font-bold text-gray-800 mb-2">الملف الشخصي</h1>
+                        <div class="w-32 h-1 bg-gradient-to-r from-blue-500 to-purple-600 mx-auto rounded-full"></div>
+                    </div>
+
+                    <!-- Profile Section -->
+                    <div class="grid lg:grid-cols-3 gap-8 items-start">
+                        <!-- Profile Image -->
+                        <div class="lg:col-span-1 text-center">
+                            <div class="inline-block p-2 bg-gradient-to-r from-blue-400 to-purple-500 rounded-3xl">
+                                <img src="1.png" alt="صورة محمد صلاح عبدالباري عبدالواحد" 
+                                     class="profile-image mx-auto"
+                                     onerror="this.src='data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTgwIiBoZWlnaHQ9IjI0MCIgdmlld0JveD0iMCAwIDE4MCAyNDAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSIxODAiIGhlaWdodD0iMjQwIiByeD0iMjAiIGZpbGw9IiM2NjdlZWEiLz4KPGNpcmNsZSBjeD0iOTAiIGN5PSI4MCIgcj0iMzAiIGZpbGw9IndoaXRlIi8+CjxwYXRoIGQ9Ik00MCAyMDBDNDAgMTY1LjgxOCA2NS44MTc2IDE0MCA5MCAxNDBIOTBDMTE0LjE4MiAxNDAgMTQwIDE2NS44MTggMTQwIDIwMFYyNDBINDBWMjAwWiIgZmlsbD0id2hpdGUiLz4KPC9zdmc+'; this.alt='صورة شخصية';">
+                            </div>
+                        </div>
+
+                        <!-- Information Section -->
+                        <div class="lg:col-span-2">
+                            <!-- Name and Title -->
+                            <div class="text-center lg:text-right mb-8">
+                                <h2 class="text-3xl font-bold text-gray-800 mb-3">محمد صلاح عبدالباري عبدالواحد</h2>
+                                <p class="text-xl text-blue-600 font-semibold inline-block px-4 py-2 rounded-full" style="background: rgba(239, 246, 255, 0.5);">
+                                    مساعد باحث (مبرمج)
+                                </p>
+                            </div>
+
+                            <!-- Academic Information -->
+                            <div class="info-section rounded-2xl p-6 mb-6">
+                                <h3 class="text-xl font-bold text-gray-800 mb-4 flex items-center">
+                                    <span class="bg-blue-500 text-white rounded-full w-8 h-8 flex items-center justify-center ml-3">🎓</span>
+                                    المعلومات الأكاديمية
+                                </h3>
+                                
+                                <div class="grid md:grid-cols-2 gap-4">
+                                    <div class="rounded-lg p-4 shadow-sm" style="background: rgba(255, 255, 255, 0.4);">
+                                        <p class="text-sm text-gray-700 mb-1">الجامعة</p>
+                                        <p class="font-semibold text-gray-900">جامعة شط العرب الأهلية</p>
+                                    </div>
+                                    
+                                    <div class="rounded-lg p-4 shadow-sm" style="background: rgba(255, 255, 255, 0.4);">
+                                        <p class="text-sm text-gray-700 mb-1">الكلية</p>
+                                        <p class="font-semibold text-gray-900">كلية العلوم</p>
+                                    </div>
+                                    
+                                    <div class="rounded-lg p-4 shadow-sm" style="background: rgba(255, 255, 255, 0.4);">
+                                        <p class="text-sm text-gray-700 mb-1">القسم</p>
+                                        <p class="font-semibold text-gray-900">قسم علم الحاسوب</p>
+                                    </div>
+                                    
+                                    <div class="rounded-lg p-4 shadow-sm" style="background: rgba(255, 255, 255, 0.4);">
+                                        <p class="text-sm text-gray-700 mb-1">عنوان السكن</p>
+                                        <p class="font-semibold text-gray-900">العراق - البصرة - أبي الخصيب</p>
+                                    </div>
+                                </div>
+                            </div>
+
+
+                        </div>
+                    </div>
+
+
+                </div>
+            </div>
+        </div>
+    </div>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9840ba218222d0f0',t:'MTc1ODcwMDYwNS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
